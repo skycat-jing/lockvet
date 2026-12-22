@@ -1,0 +1,8 @@
+--index-url https://pypi.org/simple
+--extra-index-url https://packages.internal.example/simple
+
+Django>=4.2
+celery[all]==5.3.6
+pydantic==2.*
+internal-tools @ https://artifacts.example.com/internal-tools-1.2.0.tar.gz
+-e .
